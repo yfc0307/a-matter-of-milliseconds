@@ -11,7 +11,7 @@
 **Author:** Yufan Chen  
 **Affiliation:** School of Computing Science, University of Glasgow  
 **Contact:** [3225531c@student.gla.ac.uk](mailto:3225531c@student.gla.ac.uk)  
-**Version date:** 29 November 2026
+**Version date:** 30 November 2026
 
 This repository hosts the author's working preprint. The manuscript may be revised multiple times, including before the IEEE CoG 2027 submission deadline. The PDF linked above is the current public version and may differ from a version uploaded to the conference submission system. The submission status does not indicate that peer review has begun or that the paper has been accepted. This is an author-prepared manuscript, not an IEEE-published version of record.
 
